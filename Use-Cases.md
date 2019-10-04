@@ -1,5 +1,5 @@
 As A:
-Library IT Members
+**Library IT Members**
 
 I want to be able to:
 *  Find out who to assign a Help Call for an application
@@ -8,7 +8,7 @@ I want to be able to:
 *   Add an upgrade to a current application
 *   Decommission an application.
 
-As A:  Application Developer
+As A:  **Application Developer**
 
 I want to be able to:
 * Add a new application to the portfolio
@@ -16,12 +16,12 @@ I want to be able to:
 *   Decommission an application
 *   Get an email when an application is created
 
-As A: Department Heads
+As A: **Department Heads**
 
 I want to be able to:
 * See all of the applications in use by my department
 
-As A:CTO
+As A:**CTO**
 
 I want to be able to:
 * Find out who manages an application
