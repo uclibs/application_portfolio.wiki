@@ -1,11 +1,11 @@
 As A:
   Library IT Members
 I want to be able to:
-  Find out who to assign a Help Call for an application
-  Find out who the last time an application was updated
-  Add a new application to the portfolio
-  Add an upgrade to a current application
-  Decommission an application.
+*  Find out who to assign a Help Call for an application
+*   Find out who the last time an application was updated
+*   Add a new application to the portfolio
+*   Add an upgrade to a current application
+*   Decommission an application.
 
 As A:  
   Application Developer
