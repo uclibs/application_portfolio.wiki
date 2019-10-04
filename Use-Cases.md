@@ -10,19 +10,21 @@ I want to be able to:
 
 As A:  
   Application Developer
+
 I want to be able to:
-  Add a new application to the portfolio
-  Update the development status of an application
-  Decommission an application
-  Get an email when an application is created
+  * Add a new application to the portfolio
+*   Update the development status of an application
+*   Decommission an application
+*   Get an email when an application is created
 
 As A:
   Department Heads
+
 I want to be able to:
-  See all of the applications in use by my department
+  * See all of the applications in use by my department
 
 As A:
   CTO
 I want to be able to:
-  Find out who manages an application
-  Find out which applications are scheduled for an upgrade
+  * Find out who manages an application
+*   Find out which applications are scheduled for an upgrade
