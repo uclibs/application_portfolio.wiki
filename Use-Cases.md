@@ -9,7 +9,7 @@ I want to be able to:
 *   Decommission an application.
 
 As A:  
-  Application Developer
+Application Developer
 
 I want to be able to:
   * Add a new application to the portfolio
@@ -18,13 +18,13 @@ I want to be able to:
 *   Get an email when an application is created
 
 As A:
-  Department Heads
+Department Heads
 
 I want to be able to:
   * See all of the applications in use by my department
 
 As A:
-  CTO
+CTO
 I want to be able to:
   * Find out who manages an application
 *   Find out which applications are scheduled for an upgrade
