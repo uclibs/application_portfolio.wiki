@@ -26,3 +26,13 @@ As A:**CTO**
 I want to be able to:
 * Find out who manages an application
 *   Find out which applications are scheduled for an upgrade
+
+As A: **Submitter**
+
+I want to be able to:
+* See all of the applications in use by my department
+
+As A: **Faculty / Staff**
+
+I want to be able to:
+* See all of the applications in use by my department
