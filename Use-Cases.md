@@ -1,6 +1,7 @@
 As An:
 **Unauthenticated User**
-*I should not be able to see any content in the portfolio
+
+*  I should not be able to see any content in the portfolio
 So that content is protected from people who should not see it
 
 As A:
