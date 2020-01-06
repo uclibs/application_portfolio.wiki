@@ -3,6 +3,10 @@ As An:
 
 *  I should not be able to see any content in the portfolio
 So that content is protected from people who should not see it
+*  I want to be able to submit basic details for my new application to the portfolio
+So that my application can be tracked by the portfolio
+(admins receive an email notification of this submission)
+
 
 As A:
 **Library IT Members**
