@@ -7,6 +7,10 @@ So that content is protected from people who should not see it
 So that my application can be tracked by the portfolio
 (admins receive an email notification of this submission)
 
+As An:
+**Unauthenticated User with no Role**
+*  I want to see all software records, but not create, edit, or delete them.
+So that I can access application details (excluding sensitive details)
 
 As A:
 **Library IT Members**
