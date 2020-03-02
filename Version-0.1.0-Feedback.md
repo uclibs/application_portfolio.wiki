@@ -3,3 +3,4 @@
 * Dashboard
 * Menu
 * Search
+* Roles
