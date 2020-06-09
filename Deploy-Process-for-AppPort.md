@@ -5,7 +5,7 @@ Deploy Process for AppPort
 1.  Merge qa into master.
 1.  Production Deploy
 
-''' <server.uc.edu>
+'' <server.uc.edu>
 	/opt/webapps
 	bin/bundle exec rails console production
 	bin/bundle exec pumactl stop
@@ -14,4 +14,4 @@ Deploy Process for AppPort
 
 <localhost>
 	cap qa deploy
-        cap production deploy '''
+        cap production deploy ''
