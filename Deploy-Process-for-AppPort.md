@@ -2,16 +2,10 @@ Deploy Process for AppPort
 
 1.  Merge all feature branches into qa.
 
-Create a release branch based on the develop branch.
-git checkout -b release
+[Deploy to QA server]
+https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md
 
-Make any changes and commits needed.
-
-Push the release branch to GitHub
-git push origin release
-
-[Deploy to QA server] https://git.uc.edu/UCLIBS/private_documentation/blob/master/Capistrano_Deploy.md
-
+`cap qa deploy`
 
 Complete the Change Management Form.
 
