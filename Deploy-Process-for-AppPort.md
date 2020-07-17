@@ -16,20 +16,20 @@ Deploy Process for AppPort
 
 * Merge the qa branch into the master branch 
 
-'git checkout master
+`git checkout master
 git pull
-git merge qa'
+git merge qa`
 
 * Push the master branch to GitHub
 
-'git push origin master'
+`git push origin master`
 * In the master branch, tag a new release in Git and push it to the remote
-'git checkout master
+`git checkout master
 ex. git tag -a v1.4.0 -m '10-01-2014'
-git push --tags'
+git push --tags`
 
 * Deploy to Production after Change Management Request is APPROVED.
-'cap production deploy'
+`cap production deploy`
 
 * Make any needed changes to the server environment (cron jobs, etc.)
   * Recaptcha Keys
