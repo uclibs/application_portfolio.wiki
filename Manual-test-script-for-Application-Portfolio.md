@@ -174,7 +174,7 @@ _Please refer to [Roles in Application Portfolio](https://github.com/uclibs/appl
 7) Make necessary edits and enter your password to confirm the changes and click on `Save` button.
 8) You must be navigated to _My Profile_ section as in step-3.
 
-## Import Data
+## F) Import Data
 
 1) You need to be only an **`Admin`** to manage all users
 2) Go to the dashboard and in the hamburger menu options, click on the `Import Data` button.
@@ -186,7 +186,7 @@ _Please refer to [Roles in Application Portfolio](https://github.com/uclibs/appl
 8) Select the `Software Record` option first and upload the CSV file. Make sure that this process must be followed either by the creation of Software Types/Vendor Records or by a manual evaluation that all Software Types/Vendor Records provided in the file are in the system.
 9) Wait for the results of the import data option to appear in the right window.
 
-## Export Data
+## G) Export Data
 
 1) You must be either `**Admin/Owner**` to export data from the application.
 2) Go to the dashboard.
