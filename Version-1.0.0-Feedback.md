@@ -10,7 +10,7 @@
   * How secure is the sensitive data field ? (BK)
 * Metadata
   * We could use a configuration field (DG)
-  * We need fields for DEV/PROD/QA URL (TS)
+  * We need fields for DEV/PROD/QA URL (DG)
   * We need to have backend URL field (TS)
   * We need to clean up the Status Field (TS)
 
