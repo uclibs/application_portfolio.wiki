@@ -33,7 +33,7 @@
 
 ### C.i) Role Verification
 
-1) Login into the application using the account you created in step _B.i_
+1) Login into the application using the account you created in the [Login/Signup step](https://github.com/uclibs/application_portfolio/wiki/Manual-test-script-for-Application-Portfolio#bi-login--signup)
 2) Scroll to the hamburger menu that is visible in the left top corner and click on it.
 3) Verify the role of the account you logged in with the header of the expanded hamburger menu.
 4) Make sure you have all options each specific to each individual role.
