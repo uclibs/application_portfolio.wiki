@@ -14,7 +14,7 @@
   * We need to have backend URL field (TS)
   * We need to clean up the Status Field (TS)
 
-### Suggestion from MC
+### Feedback from MC
 
 Login page
 * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" 
