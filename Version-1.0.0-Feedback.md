@@ -1,8 +1,16 @@
 * UX
-  * Left Justified the entries in the dashbaord (MC)
+  * Left justified the entries in the catalog/dashboard (MC)
+  * button labels are too descriptive - go with simple "save", "cancel", etc (MC)
+  * we have a mix of button text and icons - all should be text
 * Navigation
+  * Edit / Update / Back Bug (TS)
 * Dashboard
   * Bottom Software Records Graph needs to be something else calendar based. (TS)
+  * get rid of the animations (MC)
+  * black background and lots of colors is too much - hard on eyes (MC)
+  * everything should be left aligned (MC)
+  * be consistent on use of "https" - leave it out (MC)
+  * "no url" - change to dash or leave blank (MC)
 * Menu
 * Search
   * How could ServiceNow be integrated )BK)
@@ -13,22 +21,10 @@
   * We need fields for DEV/PROD/QA URL (DG)
   * We need to have backend URL field (TS)
   * We need to clean up the Status Field (TS)
+* Login page
+  * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" (MC)
 
 ### Feedback from MC
-
-Login page
-* "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" 
-
-Dashboard
-* get rid of the animations
-* black background and lots of colors is too much - hard on eyes
-* everything should be left aligned
-* be consistent on use of "https" - leave it out
-* "no url" - change to dash or leave blank
-
-General
-* button labels are too descriptive - go with simple "save", "cancel", etc
-* we have a mix of button text and icons - all should be text
 
 Edit software record page
 * The + and - interface for multiple values is odd.  Can't remove the first person
