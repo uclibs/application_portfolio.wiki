@@ -23,7 +23,7 @@
   * We need to have backend URL field (TS) https://github.com/uclibs/application_portfolio/issues/146
   * We need to clean up the Status Field (TS) https://github.com/uclibs/application_portfolio/issues/145
 * Login page
-  * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" (MC)
+  * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" (MC) https://github.com/uclibs/application_portfolio/issues/176
 * CRUD 
   * The + and - interface for multiple values is odd.  Can't remove the first person (MC)
   * it lost changes in the support contract field (MC)
