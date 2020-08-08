@@ -10,7 +10,7 @@
   * Bottom Software Records Graph needs to be something else calendar based. (TS) https://github.com/uclibs/application_portfolio/issues/173
   * get rid of the animations (MC)
   * black background and lots of colors is too much - hard on eyes (MC)
-  * be consistent on use of "https" - leave it out (MC)
+  * be consistent on use of "https" - leave it out (MC) https://github.com/uclibs/application_portfolio/issues/174
   * "no url" - change to dash or leave blank (MC)
 * Menu
 * Search
