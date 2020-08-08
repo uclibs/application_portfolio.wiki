@@ -40,7 +40,7 @@
   * Confusing.  "cloud" is a location not a type (MC)
   * why is "type" important/relevant for us? (MC)
 
-* Vendors
+* Vendors https://github.com/uclibs/application_portfolio/issues/180
   * vendor "university of cincinnati" should be "UCL" or "UCL App Dev" (MC)
   * multiple "uc" vendors.  there's a "vendor" vendor (MC)
   * Should maybe be "vendor/provider" (MC)
