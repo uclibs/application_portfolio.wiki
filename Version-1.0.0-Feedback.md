@@ -7,10 +7,9 @@
 * Navigation
   * Edit / Update / Back Bug - no need for back button (TS) https://github.com/uclibs/application_portfolio/issues/172
 * Dashboard
-  * Bottom Software Records Graph needs to be something else calendar based. (TS)
+  * Bottom Software Records Graph needs to be something else calendar based. (TS) https://github.com/uclibs/application_portfolio/issues/173
   * get rid of the animations (MC)
   * black background and lots of colors is too much - hard on eyes (MC)
-  * everything should be left aligned (MC)
   * be consistent on use of "https" - leave it out (MC)
   * "no url" - change to dash or leave blank (MC)
 * Menu
