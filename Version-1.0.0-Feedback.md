@@ -25,7 +25,7 @@
 * Login page
   * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" (MC) https://github.com/uclibs/application_portfolio/issues/176
 * CRUD 
-  * The + and - interface for multiple values is odd.  Can't remove the first person (MC)
+  * The + and - interface for multiple values is odd.  Can't remove the first person (MC) https://github.com/uclibs/application_portfolio/issues/177
   * it lost changes in the support contract field (MC)
   * "product owner" should be "product lead/contact" (MC)
 
