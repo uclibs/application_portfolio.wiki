@@ -11,12 +11,12 @@
   * get rid of the animations (MC)
   * black background and lots of colors is too much - hard on eyes (MC)
   * be consistent on use of "https" - leave it out (MC) https://github.com/uclibs/application_portfolio/issues/174
-  * "no url" - change to dash or leave blank (MC)
+  * "no url" - change to dash or leave blank (MC) https://github.com/uclibs/application_portfolio/issues/175
 * Menu
 * Search
   * How could ServiceNow be integrated )BK)
 * Roles and Security
-  * How secure is the sensitive data field ? (BK)
+  * How secure is the sensitive data field ? (BK) https://github.com/uclibs/application_portfolio/issues/167
 * Metadata
   * We could use a configuration field (DG)
   * We need fields for DEV/PROD/QA URL (DG)
