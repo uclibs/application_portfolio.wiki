@@ -1,9 +1,11 @@
 * UX
   * Left justified the entries in the catalog/dashboard (MC)
   * button labels are too descriptive - go with simple "save", "cancel", etc (MC)
-  * we have a mix of button text and icons - all should be text
+  * we have a mix of button text and icons - all should be text (MC)
+  * Footer  blends in with black from other parts of the page (MC)
+  * Footer  has grey text (low contrast) (MC)
 * Navigation
-  * Edit / Update / Back Bug (TS)
+  * Edit / Update / Back Bug - no need for back button (TS)
 * Dashboard
   * Bottom Software Records Graph needs to be something else calendar based. (TS)
   * get rid of the animations (MC)
@@ -23,37 +25,26 @@
   * We need to clean up the Status Field (TS)
 * Login page
   * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" (MC)
+* CRUD 
+  * The + and - interface for multiple values is odd.  Can't remove the first person (MC)
+  * it lost changes in the support contract field (MC)
+  * "product owner" should be "product lead/contact" (MC)
 
-### Feedback from MC
+* Content
+  * don't include campus wide applications - servicenow, etc.- we are not responsible for maintaining them (MC)
+  * include it if we have a license, service agreement, (MC)
+  * shuttle?, aem?, webex, adobe cloud - remove these (MC)
+  * sample data? python scripts? (MC)
+  * should we delete apps or archive them? (MC)
 
-Edit software record page
-* The + and - interface for multiple values is odd.  Can't remove the first person
-* it lost changes in the support contract field
-* "product owner" should be "product lead/contact"
+* Software type
+  * Confusing.  "cloud" is a location not a type (MC)
+  * why is "type" important/relevant for us? (MC)
 
-software record show page
-* edit and back button is confusing - no need for back button
-
-Content
-* don't include campus wide applications - servicenow, etc.- we are not responsible for maintaining them
-* include it if we have a license, service agreement,
-* shuttle?, aem?, webex, adobe cloud - remove these
-* sample data? python scripts?
-* should we delete apps or archive them?
-
-software type
-* Confusing to her.  "cloud" is a location not a type
-* why is "type" important/relevant for us?
-
-Vendors
-* vendor "university of cincinnati" should be "UCL" or "UCL App Dev"
-* May got stuck on the edit vendor page - cancel - back - cancel
-* multiple "uc" vendors.  there's a "vendor" vendor
-* Should maybe be "vendor/provider"
-
-Footer
-* blends in with black from other parts of the page
-* has grey text (low contrast)
+* Vendors
+  * vendor "university of cincinnati" should be "UCL" or "UCL App Dev" (MC)
+  * multiple "uc" vendors.  there's a "vendor" vendor (MC)
+  * Should maybe be "vendor/provider" (MC)
 
 ### DONE
   * Back button doesn't take me to previous visited page. (MU) - DONE
