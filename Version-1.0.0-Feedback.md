@@ -5,7 +5,7 @@
   * Footer  blends in with black from other parts of the page (MC) https://github.com/uclibs/application_portfolio/issues/171
   * Footer  has grey text (low contrast) (MC) https://github.com/uclibs/application_portfolio/issues/171
 * Navigation
-  * Edit / Update / Back Bug - no need for back button (TS)
+  * Edit / Update / Back Bug - no need for back button (TS) https://github.com/uclibs/application_portfolio/issues/172
 * Dashboard
   * Bottom Software Records Graph needs to be something else calendar based. (TS)
   * get rid of the animations (MC)
