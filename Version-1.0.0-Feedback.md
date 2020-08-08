@@ -29,14 +29,14 @@
   * it lost changes in the support contract field (MC) https://github.com/uclibs/application_portfolio/issues/178
   * "product owner" should be "product lead/contact" (MC) https://github.com/uclibs/application_portfolio/issues/179
 
-* Content
+* Content https://github.com/uclibs/application_portfolio/issues/180
   * don't include campus wide applications - servicenow, etc.- we are not responsible for maintaining them (MC)
   * include it if we have a license, service agreement, (MC)
   * shuttle?, aem?, webex, adobe cloud - remove these (MC)
   * sample data? python scripts? (MC)
   * should we delete apps or archive them? (MC)
 
-* Software type
+* Software type https://github.com/uclibs/application_portfolio/issues/180
   * Confusing.  "cloud" is a location not a type (MC)
   * why is "type" important/relevant for us? (MC)
 
