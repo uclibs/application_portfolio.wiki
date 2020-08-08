@@ -19,8 +19,8 @@
   * How secure is the sensitive data field ? (BK) https://github.com/uclibs/application_portfolio/issues/167
 * Metadata
   * We could use a configuration field (DG)
-  * We need fields for DEV/PROD/QA URL (DG)
-  * We need to have backend URL field (TS)
+  * We need fields for DEV/PROD/QA URL (DG) https://github.com/uclibs/application_portfolio/issues/146
+  * We need to have backend URL field (TS) https://github.com/uclibs/application_portfolio/issues/146
   * We need to clean up the Status Field (TS)
 * Login page
   * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" (MC)
