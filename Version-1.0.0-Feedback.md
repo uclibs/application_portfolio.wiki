@@ -1,7 +1,7 @@
 * UX
   * Left justified the entries in the catalog/dashboard (MC) https://github.com/uclibs/application_portfolio/issues/163
-  * button labels are too descriptive - go with simple "save", "cancel", etc (MC)
-  * we have a mix of button text and icons - all should be text (MC)
+  * button labels are too descriptive - go with simple "save", "cancel", etc (MC) https://github.com/uclibs/application_portfolio/issues/170
+  * we have a mix of button text and icons - all should be text (MC) https://github.com/uclibs/application_portfolio/issues/170
   * Footer  blends in with black from other parts of the page (MC)
   * Footer  has grey text (low contrast) (MC)
 * Navigation
