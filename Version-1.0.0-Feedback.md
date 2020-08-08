@@ -27,7 +27,7 @@
 * CRUD 
   * The + and - interface for multiple values is odd.  Can't remove the first person (MC) https://github.com/uclibs/application_portfolio/issues/177
   * it lost changes in the support contract field (MC) https://github.com/uclibs/application_portfolio/issues/178
-  * "product owner" should be "product lead/contact" (MC)
+  * "product owner" should be "product lead/contact" (MC) https://github.com/uclibs/application_portfolio/issues/179
 
 * Content
   * don't include campus wide applications - servicenow, etc.- we are not responsible for maintaining them (MC)
