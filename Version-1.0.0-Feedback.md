@@ -21,7 +21,7 @@
   * We could use a configuration field (DG)
   * We need fields for DEV/PROD/QA URL (DG) https://github.com/uclibs/application_portfolio/issues/146
   * We need to have backend URL field (TS) https://github.com/uclibs/application_portfolio/issues/146
-  * We need to clean up the Status Field (TS)
+  * We need to clean up the Status Field (TS) https://github.com/uclibs/application_portfolio/issues/145
 * Login page
   * "A Portfolio that displays the draft, on-going projects in UC Libraries" more appropriate would be "An inventory of all applications in UC Libraries (current, in progress, legacy)" (MC)
 * CRUD 
