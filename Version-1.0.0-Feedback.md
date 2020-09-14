@@ -1,13 +1,9 @@
 * UX
-  * Left justified the entries in the catalog/dashboard (MC) https://github.com/uclibs/application_portfolio/issues/163
-  * button labels are too descriptive - go with simple "save", "cancel", etc (MC) https://github.com/uclibs/application_portfolio/issues/170
-  * we have a mix of button text and icons - all should be text (MC) https://github.com/uclibs/application_portfolio/issues/170
-  * Footer  blends in with black from other parts of the page (MC) https://github.com/uclibs/application_portfolio/issues/171
-  * Footer  has grey text (low contrast) (MC) https://github.com/uclibs/application_portfolio/issues/171
+
 * Navigation
-  * Edit / Update / Back Bug - no need for back button (TS) https://github.com/uclibs/application_portfolio/issues/172
+
 * Dashboard
-  * Bottom Software Records Graph needs to be something else calendar based. (TS) https://github.com/uclibs/application_portfolio/issues/173
+
   * get rid of the animations (MC)
   * black background and lots of colors is too much - hard on eyes (MC)
   * be consistent on use of "https" - leave it out (MC) https://github.com/uclibs/application_portfolio/issues/174
@@ -48,4 +44,11 @@
 ### DONE
   * Back button doesn't take me to previous visited page. (MU) - DONE
   * Application URL's in Dashboard (TS) - DONE
+  * Left justified the entries in the catalog/dashboard (MC) https://github.com/uclibs/application_portfolio/issues/163 - DONE
+  * button labels are too descriptive - go with simple "save", "cancel", etc (MC) https://github.com/uclibs/application_portfolio/issues/170 - DONE
+  * we have a mix of button text and icons - all should be text (MC) https://github.com/uclibs/application_portfolio/issues/170 - DONE
+  * Footer  blends in with black from other parts of the page (MC) https://github.com/uclibs/application_portfolio/issues/171 - DONE
+  * Footer  has grey text (low contrast) (MC) https://github.com/uclibs/application_portfolio/issues/171 - DONE
+  * Edit / Update / Back Bug - no need for back button (TS) https://github.com/uclibs/application_portfolio/issues/172 - DONE
+  * Bottom Software Records Graph needs to be something else calendar based. (TS) https://github.com/uclibs/application_portfolio/issues/173 - DONE
 
