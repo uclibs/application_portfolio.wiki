@@ -31,7 +31,7 @@
 
 # Deployment Workflow
 
-### Deploy to curly server (curly.libraries.uc.edu:3000)
+### [Deploy to curly server](https://github.com/uclibs/application_portfolio/wiki/Deploy-using-Capistrano) (curly.libraries.uc.edu:3000)
 
 1. Create a **release** branch based on the **qa** branch.<br />`git checkout -b release`
 
@@ -43,7 +43,7 @@
 
 1. Make sure that environment variables have site, secret key for reCaptcha purpose.
 
-### Deploy to QA server (libappstest.libraries.uc.edu/application_portfolio)
+### [Deploy to QA server](https://github.com/uclibs/application_portfolio/wiki/Deploy-using-Capistrano) (libappstest.libraries.uc.edu/application_portfolio)
 
 1. Complete the Change Management Form.
   * Wipe Content
@@ -56,7 +56,7 @@
 
 1. Deploy to QA branch using curly.<br />`cap qa deploy`
 
-### Deploy to production server (libapps2.libraries.uc.edu/application_portfolio)
+### [Deploy to Production server](https://github.com/uclibs/application_portfolio/wiki/Deploy-using-Capistrano) (libapps2.libraries.uc.edu/application_portfolio)
 
 1. Make sure you've run manual test script on QA server (libappstest.libraries.uc.edu/application_portfolio).
 
