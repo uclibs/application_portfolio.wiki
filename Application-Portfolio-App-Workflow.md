@@ -41,20 +41,36 @@
 
 1. Run `cap curly deploy` and use `webapp` credentials for the deploy to succeed.
 
+1. Make sure that environment variables have site, secret key for reCaptcha purpose.
+
 ### Deploy to QA server (libappstest.libraries.uc.edu/application_portfolio)
 
 1. Complete the Change Management Form.
+  * Wipe Content
+  * Request Security Scan
+  * Request Accessibility Scan
 
-1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout release`<br />`git pull`<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
+1. Run through the [Manual Test Script](https://github.com/uclibs/application_portfolio/wiki/Manual-test-script-for-Application-Portfolio)  on QA.
 
-1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
+1. Update the CHANGELOG.md with changes for this release
 
-1. In the master branch, tag a new release in Git and push it to the remote<br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
+1. Deploy to QA branch using curly.<br />`cap qa deploy`
 
 ### Deploy to production server (libapps2.libraries.uc.edu/application_portfolio)
 
 1. Make sure you've run manual test script on QA server (libappstest.libraries.uc.edu/application_portfolio).
 
-1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
+1. Merge the qa branch into the master branch <br />`git checkout master`<br />`git pull`<br />`git merge qa`
+
+1. Push the master branch to GitHub<br />`git push origin master`
+
+1.  In the master branch, tag a new release in Git and push it to the remote.<br />`git checkout master`<br/>Example- `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
+
+1. Update the CHANGELOG.md with changes for this release
+
+1. Deploy to Production after Change Management Request is APPROVED.<br />`cap production deploy`
+
+1. Make any needed changes to the server environment (cron jobs, etc.)<br/> 
+   * Recaptcha keys
 
 1. [Close the milestone if not already done](https://github.com/uclibs/application_portfolio/milestones)
