@@ -60,11 +60,11 @@
 
 1. Make sure you've run manual test script on QA server (libappstest.libraries.uc.edu/application_portfolio).
 
-1. Merge the qa branch into the master branch <br />`git checkout master`<br />`git pull`<br />`git merge qa`
+1. Merge the qa branch into the master branch <br />`git checkout main`<br />`git pull`<br />`git merge qa`
 
-1. Push the master branch to GitHub<br />`git push origin master`
+1. Push the main branch to GitHub<br />`git push origin master`
 
-1.  In the master branch, tag a new release in Git and push it to the remote.<br />`git checkout master`<br/>Example- `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
+1.  In the main branch, tag a new release in Git and push it to the remote.<br />`git checkout master`<br/>Example- `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
 
 1. Update the CHANGELOG.md with changes for this release
 
