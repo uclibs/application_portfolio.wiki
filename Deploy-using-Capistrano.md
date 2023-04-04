@@ -1,6 +1,7 @@
  
 ## Important
 * If you deploying to a protected server (can't access externally), then you need to setup a tunnel to deploy. To do so simply `ssh YOUR_6+2@sshap1prd01l.ad.uc.edu -L 2222:SERVER_NAME:22`. Make sure that you dont close this session, or the deploy won't work.
+* Generally you WON'T need to create a tunnel.  
 * If you are doing a local deploy, you need to make sure that you can ssh into your machine. It will make a tmux session called localhost when deploying, which you can access by `tmux attach -t localhost`.
 
 ## Deployment
