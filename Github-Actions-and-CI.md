@@ -1,153 +1,41 @@
-Notes for our Github Actions and CI 
+# Notes for our Github Actions and CI 
 
-Welcome to the application_portfolio wiki!
+## Github Log and Configuration
 
-Github Log and Configuration
+[https://github.com/uclibs/application_portfolio/actions](https://github.com/uclibs/application_portfolio/actions)
 
-https://github.com/uclibs/application_portfolio/actions
+## Workflows
 
-Workflows
+[View all Deployment](https://github.com/uclibs/application_portfolio/actions/new?category=deployment)
+[View all Security](https://github.com/uclibs/application_portfolio/actions/new?category=security)
+[View all CI](https://github.com/uclibs/application_portfolio/actions/new?category=continuous-integration)
 
-New Workflows
+### Choose a workflow
+Types of things that Github Actions can do
+* Build 
+* Test
+* Deploy your code
+* Make code reviews 
+* Branch management
+* Issue triaging work the way you want
 
-Choose a workflow
-Build, test, and deploy your code. Make code reviews, branch management, and issue triaging work the way you want. Select a workflow to get started.
+### Suggested Workflows for this repository
+Docker image : Build a Docker image to deploy, run, or push to a registry.
+Ruby on Rails : Build, lint, and test a Rails application
+Jekyll using Docker image : Package a Jekyll site using the jekyll/builder Docker image.
+Publish Node.js : Package to GitHub Packages 
+JavaScript Ruby Gem : Pushes a Ruby Gem to RubyGems and GitHub Package Registry.
+Ruby : Build and test a Ruby project with Rake.
+Deployment : Deploy a container to an Azure Web App
+AWS : Deploy to Amazon ECS service powered by AWS Fargate or Amazon EC2.
+CodeQL Analysis : Security analysis from GitHub for C, C++, C#, Go, Java, JavaScript, TypeScript, Python, Ruby and Kotlin developers.
+Code scanning : Integrate Fortify's comprehensive static code analysis (SAST) for 27+ languages into your DevSecOps workflows to build secure software faster.
+Codacy Security Scan : Free, out-of-the-box, security analysis provided by multiple open source static analysis tools.
 
-Skip this and [set up a workflow yourself ](https://github.com/uclibs/application_portfolio/new/qa?filename=.github%2Fworkflows%2Fmain.yml&workflow_template=blank)
-
-Search workflows
-Suggested for this repository
-Docker image
-By GitHub Actions
-
-Docker image logo
-Build a Docker image to deploy, run, or push to a registry.
-
-Dockerfile
-Ruby on Rails
-By GitHub Actions
-
-Ruby on Rails logo
-Build, lint, and test a Rails application
-
-Ruby
-Jekyll using Docker image
-By GitHub Actions
-
-Jekyll using Docker image logo
-Package a Jekyll site using the jekyll/builder Docker image.
-
-HTML
-Publish Node.js Package to GitHub Packages
-By GitHub Actions
-
-Publish Node.js Package to GitHub Packages logo
-Publishes a Node.js package to GitHub Packages.
-
-JavaScript
-Ruby Gem
-By GitHub Actions
-
-Ruby Gem logo
-Pushes a Ruby Gem to RubyGems and GitHub Package Registry.
-
-Ruby
-Ruby
-By GitHub Actions
-
-Ruby logo
-Build and test a Ruby project with Rake.
-
-Ruby
-Deployment
-[View all](https://github.com/uclibs/application_portfolio/actions/new?category=deployment)
-Deploy a container to an Azure Web App
-By Microsoft Azure
-
-Deploy a container to an Azure Web App logo
-Build a container and deploy it to an Azure Web App.
-
-Deployment
-Deploy to Amazon ECS
-By Amazon Web Services
-
-Deploy to Amazon ECS logo
-Deploy a container to an Amazon ECS service powered by AWS Fargate or Amazon EC2.
-
-Deployment
-Build and Deploy to GKE
-By Google Cloud
-
-Build and Deploy to GKE logo
-Build a docker container, publish it to Google Container Registry, and deploy to GKE.
-
-Deployment
-Deploy to Alibaba Cloud ACK
-By Alibaba Cloud
-
-Deploy to Alibaba Cloud ACK logo
-Deploy a container to Alibaba Cloud Container Service for Kubernetes (ACK).
-
-Deployment
-Deploy to IBM Cloud Kubernetes Service
-By IBM
-
-Deploy to IBM Cloud Kubernetes Service logo
-Build a docker container, publish it to IBM Cloud Container Registry, and deploy to IBM Cloud Kubernetes Service.
-
-Deployment
-Tencent Kubernetes Engine
-By Tencent Cloud
-
-Tencent Kubernetes Engine logo
-This workflow will build a docker container, publish and deploy it to Tencent Kubernetes Engine (TKE).
-
-Deployment
-OpenShift
-By Red Hat
-
-OpenShift logo
-Build a Docker-based project and deploy it to OpenShift.
-
-Deployment
-Deploy Node.js to Azure Web App
-By Microsoft Azure
-
-Deploy Node.js to Azure Web App logo
-Build a Node.js project and deploy it to an Azure Web App.
-
-Deployment
-Security
-[View all](https://github.com/uclibs/application_portfolio/actions/new?category=security)
-CodeQL Analysis
-By GitHub
-
-Security analysis from GitHub for C, C++, C#, Go, Java, JavaScript, TypeScript, Python, Ruby and Kotlin developers.
-
-Code scanning
-Fortify on Demand Scan
-By Micro Focus
-
-Fortify on Demand Scan logo
-Integrate Fortify's comprehensive static code analysis (SAST) for 27+ languages into your DevSecOps workflows to build secure software faster.
-
-Code scanning
-Codacy Security Scan
-By Codacy
-
-Codacy Security Scan logo
-Free, out-of-the-box, security analysis provided by multiple open source static analysis tools.
-
-Code scanning
-Snyk Security
-By Snyk
-
-Snyk Security logo
-Detect vulnerabilities across your applications and infrastructure with the Snyk platform.
 
 Code scanning
 Continuous integration
-[View all](https://github.com/uclibs/application_portfolio/actions/new?category=continuous-integration)
+
 Publish Docker Container
 By GitHub Actions
 
