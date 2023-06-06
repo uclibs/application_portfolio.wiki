@@ -6,11 +6,11 @@
 
 ## Workflows
 
-[View all Deployment](https://github.com/uclibs/application_portfolio/actions/new?category=deployment)
-[View all Security](https://github.com/uclibs/application_portfolio/actions/new?category=security)
-[View all CI](https://github.com/uclibs/application_portfolio/actions/new?category=continuous-integration)
-[View all Automation](https://github.com/uclibs/application_portfolio/actions/new?category=automation)
-[View all Pages](https://github.com/uclibs/application_portfolio/actions/new?category=pages)
+* [View all Deployment](https://github.com/uclibs/application_portfolio/actions/new?category=deployment)
+* [View all Security](https://github.com/uclibs/application_portfolio/actions/new?category=security)
+* [View all CI](https://github.com/uclibs/application_portfolio/actions/new?category=continuous-integration)
+* [View all Automation](https://github.com/uclibs/application_portfolio/actions/new?category=automation)
+* [View all Pages](https://github.com/uclibs/application_portfolio/actions/new?category=pages)
 
 ### Choose a workflow
 Types of things that Github Actions can do
@@ -42,10 +42,10 @@ Types of things that Github Actions can do
 
 ### Workflows Running on Application Portfolio
 
-Add Rubocop Check
-Add Bundler Audit
-Update main.yml
-Configure Github Actions for CI and coveralls upload
+* Add Rubocop Check
+* Add Bundler Audit
+* Update main.yml
+* Configure Github Actions for CI and coveralls upload
 
 ## Our Github Actions configuration file (Main.yml)
 
