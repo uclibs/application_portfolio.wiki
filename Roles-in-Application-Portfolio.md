@@ -12,12 +12,28 @@ There are **4 types of roles** in the Application Portfolio.
             * Create a Software Record
 		* Create a Vendor Record
 		* Create a Software Type
+                * Create a Status
+                * Create a Hosting Environment
+                * Create a Change Request
+	        * View a Software Record (ALL)
+		* View a Vendor Record (ALL)
+		* View a Software Type (ALL)
+		* View a Status (ALL)
+		* View a Hosting Environment (ALL)
+		* View a Change Request (ALL)
+                * View Software Upgrades
 		* Edit a Software Record
 		* Edit a Vendor Record
 		* Edit a Software Type
-		* View a Software Record
-		* View a Vendor Record
-		* View a Software Type
+                * Edit a Status
+		* Edit a Hosting Environment
+		* Edit a Change Request
+                * Export all Software Record
+		* Export all Vendor Record
+		* Export all Software Type
+                * Export all Status
+		* Export all Hosting Environment
+		* Export all Change Request
 		* Delete a Software Record
 		* Delete a Vendor Record
 		* Delete a Software Type
@@ -30,15 +46,31 @@ There are **4 types of roles** in the Application Portfolio.
 		i) Manager cannot grant/revoke roles to users. Only Admin has that feature enabled.		
 		ii) Manager cannot use the feature of “Import seed data” which is used to import data into the application using the UI.
 	- In-detail manager has following permissions:
-		* Create a Software Record
+                * Create a Software Record
 		* Create a Vendor Record
 		* Create a Software Type
+                * Create a Status
+                * Create a Hosting Environment
+                * Create a Change Request
+	        * View a Software Record (ALL)
+		* View a Vendor Record (ALL)
+		* View a Software Type (ALL)
+		* View a Status (ALL)
+		* View a Hosting Environment (ALL)
+		* View a Change Request (ALL)
+                * View Software Upgrades
 		* Edit a Software Record
 		* Edit a Vendor Record
 		* Edit a Software Type
-		* View a Software Record
-		* View a Vendor Record
-		* View a Software Type
+                * Edit a Status
+		* Edit a Hosting Environment
+		* Edit a Change Request
+                * Export all Software Record
+		* Export all Vendor Record
+		* Export all Software Type
+                * Export all Status
+		* Export all Hosting Environment
+		* Export all Change Request
 		* Delete a Software Record
 		* Delete a Vendor Record
 		* Delete a Software Type
