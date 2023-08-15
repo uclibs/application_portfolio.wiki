@@ -47,21 +47,29 @@ There are **4 types of roles** in the Application Portfolio.
 	- Owner has only view and edit permissions for any record in the application.
 	- Owner cannot create, grant, revoke, import data into the application.
 	- In-detail owner has the following permissions:
-		* View a Software Record
-		* View a Vendor Record
-		* View a Software Type
+		* View a Software Record (ALL)
+		* View a Vendor Record (ALL)
+		* View a Software Type (ALL)
+		* View a Status (ALL)
+		* View a Hosting Environment (ALL)
+		* View a Change Request (ALL)
 		* Edit a Software Record
 		* Edit a Vendor Record
 		* Edit a Software Type
+                * Edit a Status
+		* Edit a Hosting Environment
+		* Edit a Change Request
 
 ## 4. Viewer
 	- Viewer role is very similar to a general audience.
 	- Viewer can just view a record. Viewer cannot create, edit and delete any record in the application.
 	- In-detail viewer has following permissions:
-		* Edit a Software Record
-		* Edit a Vendor Record
-		* Edit a Software Type
-		* Delete a Software Record
-		* Delete a Vendor Record
-		* Delete a Software Type
+		* View a Software Record (ALL)
+		* View a Vendor Record (ALL)
+		* View a Software Type (ALL)
+		* View a Status (ALL)
+		* View a Hosting Environment (ALL)
+		* View a Change Request (ALL)
+                * Request a Software Title
+
 
