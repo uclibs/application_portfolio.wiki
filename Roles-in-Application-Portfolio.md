@@ -53,12 +53,20 @@ There are **4 types of roles** in the Application Portfolio.
 		* View a Status (ALL)
 		* View a Hosting Environment (ALL)
 		* View a Change Request (ALL)
+                * View Software Upgrades
 		* Edit a Software Record
 		* Edit a Vendor Record
 		* Edit a Software Type
                 * Edit a Status
 		* Edit a Hosting Environment
 		* Edit a Change Request
+                * Export all Software Record
+		* Export all Vendor Record
+		* Export all Software Type
+                * Export all Status
+		* Export all Hosting Environment
+		* Export all Change Request
+
 
 ## 4. Viewer
 	- Viewer role is very similar to a general audience.
