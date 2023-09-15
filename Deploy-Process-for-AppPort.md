@@ -14,7 +14,7 @@ Deploy Process for AppPort
 
 * Update the CHANGELOG.md with changes for this release
 
-* Merge the qa branch into the master branch 
+* Merge the qa branch into the main branch 
 
 `git checkout main
  git pull
@@ -24,7 +24,7 @@ git main qa`
 
 `git push origin master`
 * In the master branch, tag a new release in Git and push it to the remote
-`git checkout master
+`git checkout main
 ex. git tag -a v1.4.0 -m '10-01-2014'
 git push --tags`
 
