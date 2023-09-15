@@ -16,9 +16,9 @@ Deploy Process for AppPort
 
 * Merge the qa branch into the master branch 
 
-`git checkout master
-git pull
-git merge qa`
+`git checkout main
+ git pull
+git main qa`
 
 * Push the master branch to GitHub
 
