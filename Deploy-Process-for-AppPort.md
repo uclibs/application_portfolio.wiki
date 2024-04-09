@@ -22,8 +22,8 @@ Deploy Process for AppPort
 
 * Push the master branch to GitHub
 
-`git push origin master`
-* In the master branch, tag a new release in Git and push it to the remote
+`git push origin main`
+* In the main branch, tag a new release in Git and push it to the remote
 `git checkout main
 ex. git tag -a v1.4.0 -m '10-01-2014'
 git push --tags`
