@@ -62,7 +62,7 @@
 
 1. Merge the qa branch into the master branch <br />`git checkout main`<br />`git pull`<br />`git merge qa`
 
-1. Push the main branch to GitHub<br />`git push origin master`
+1. Push the main branch to GitHub<br />`git push origin main`
 
 1.  In the main branch, tag a new release in Git and push it to the remote.<br />`git checkout master`<br/>Example- `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
 
