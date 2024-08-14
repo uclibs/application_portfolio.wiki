@@ -8,8 +8,9 @@
 1. Make sure that the branch you want to deploy has Capistrano functionality.
 1. Determine where you want to deploy to (available options are in config/deploy).
 1. Make sure all changes have been saved and commited to GitHub. If they are not, Capistrano will use what is currently committed.
-1. Run the command `cap DEPLOY_SERVER deploy`. This will prompt you for the credentials for the user to deploy with. Use the apache user. After that, the deploy should start.
+1. Run the command `bundle exec cap DEPLOY_SERVER deploy`. This will prompt you for the credentials for the user to deploy with. Use the apache user. After that, the deploy should start.
 1. At the end of the deploy, you should get a green sentence that says that the deploy was successful.
+1. NOTICE : You have to still run two commands from the server as the apache user in the /opt/webapps/application_portfolio/current folder.  `RAILS_ENV=production bundle exec rails assets:precompile` and `RAILS_ENV=production bundle exec rails db:migrate`
 
 ## Notes
 * Most settings to use for deploys can be changed in their deploy file (Located in config/deploy).
