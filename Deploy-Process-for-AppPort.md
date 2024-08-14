@@ -29,7 +29,9 @@ ex. git tag -a v1.4.0 -m '10-01-2014'
 git push --tags`
 
 * Deploy to Production after Change Management Request is APPROVED.
-`cap production deploy`
+`bundle exec cap production deploy`
+
+* NOTICE : You have to still run two commands from the server as the apache user in the /opt/webapps/application_portfolio/current folder. RAILS_ENV=production bundle exec rails assets:precompile and RAILS_ENV=production bundle exec rails db:migrate
 
 * Make any needed changes to the server environment (cron jobs, etc.)
   * Recaptcha Keys
