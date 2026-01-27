@@ -31,7 +31,7 @@ git push --tags`
 * Deploy to Production after Change Management Request is APPROVED.
 `bundle exec cap production deploy`
 
-* NOTICE : You have to still run two commands from the server as the apache user in the /opt/webapps/application_portfolio/current folder. `RAILS_ENV=production bundle exec rails assets:precompile` and `RAILS_ENV=production bundle exec rails db:migrate`
+* NOTICE : You have to still run two commands from the server as the apache user in the /opt/webapps/application_portfolio/current folder. `RAILS_ENV=production bundle exec rails assets:precompile` and `RAILS_ENV=production bundle exec rails db:migrate` and `RAILS_ENV=production bundle exec rails assets:clobber`
 
 * Make any needed changes to the server environment (cron jobs, etc.)
   * Recaptcha Keys
