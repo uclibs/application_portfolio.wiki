@@ -28,6 +28,8 @@ Deploy Process for AppPort
 ex. git tag -a v1.4.0 -m '10-01-2014'
 git push --tags`
 
+* Create a release on Github
+
 * Deploy to Production after Change Management Request is APPROVED.
 `bundle exec cap production deploy`
 
